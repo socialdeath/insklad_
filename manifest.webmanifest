@@ -5,7 +5,7 @@
   "lang": "ru",
   "start_url": "https://insklad-nt.ru/",
   "scope": "https://insklad-nt.ru/",
-  "display": "standalone",
+  "display": "browser",
   "prefer_related_applications": false,
   "background_color": "#ffffff",
   "theme_color": "#ff8000",
